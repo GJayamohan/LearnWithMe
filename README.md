@@ -7,7 +7,7 @@
 | **Name** | Gyana Jaya Mohan |
 | **Roll number** | 2311CS020086 |
 | **Deployed application** | https://ai-study-lab-drab.vercel.app |
-| **Demonstration video** | _add the video link here_ |
+| **Demonstration video** | https://drive.google.com/file/d/1kyowg59PGAFQTm7N7_hTZZTHhqLMMQaW/view?usp=sharing |
 | **Repository** | https://github.com/GJayamohan/AI-StudyLab |
 
 A full-stack web application where admins manage users and courses, instructors upload learning
